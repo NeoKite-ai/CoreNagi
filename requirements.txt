@@ -1,0 +1,5 @@
+PyQt6
+llama-cpp-python
+jinja2
+pypdf  # 任意: PDF ファイルを添付する場合のみ必要
+numpy  # llama-cpp-python の依存として入ります。RAG の検索で使います
