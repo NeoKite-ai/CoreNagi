@@ -131,7 +131,7 @@ Python・PyQt6・llama-cpp-python で作った、GGUF 形式の言語モデル�
 ## インストールと起動
 
 ```bash
-git clone https://github.com/<あなたのGitHubユーザー名>/CoreNagi.git
+git clone https://github.com/NeoKite-ai/CoreNagi.git
 cd CoreNagi
 python -m venv .venv
 .venv\Scripts\activate        # Windows（PowerShell / コマンドプロンプト）
